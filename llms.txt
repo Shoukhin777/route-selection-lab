@@ -1,0 +1,28 @@
+# Route Selection Lab
+
+> Explore how longest-prefix matching, administrative distance and route metrics affect route selection.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: IPv4/IPv6 routes and destination addresses
+- Outputs: Selected route candidates and equal-cost ties
+- Example: `python tool.py scenario.json`
+- Limitations: Simplified routing model; no policy routing, recursion or actual configuration changes.
+- Topics: ipv6, network-engineering, networking, python, routing, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
